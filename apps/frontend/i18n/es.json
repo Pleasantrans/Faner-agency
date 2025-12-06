@@ -1,0 +1,146 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "language": "Idioma"
+  },
+  "auth": {
+    "login": {
+      "title": "Iniciar Sesión",
+      "subtitle": "Accede a tu cuenta",
+      "email": "Correo",
+      "password": "Contraseña",
+      "button": "Iniciar Sesión",
+      "forgotPassword": "¿Olvidaste tu contraseña?",
+      "createAccount": "Crear cuenta",
+      "errors": {
+        "invalidCredentials": "Correo o contraseña incorrectos",
+        "required": "Los campos son obligatorios"
+      }
+    },
+    "register": {
+      "title": "Crear Cuenta",
+      "subtitle": "Comienza con FANER AGENCY",
+      "fullName": "Nombre Completo",
+      "email": "Correo",
+      "password": "Contraseña",
+      "confirmPassword": "Confirmar Contraseña",
+      "workspaceName": "Nombre de tu Agencia",
+      "button": "Crear Cuenta",
+      "alreadyHaveAccount": "¿Ya tienes una cuenta?",
+      "login": "Iniciar Sesión"
+    },
+    "forgotPassword": {
+      "title": "Recuperar Contraseña",
+      "subtitle": "Te enviaremos un enlace para recuperar tu contraseña",
+      "email": "Correo",
+      "button": "Enviar Enlace",
+      "backToLogin": "Volver al inicio de sesión"
+    }
+  },
+  "dashboard": {
+    "superadmin": {
+      "title": "Panel de Super Admin",
+      "stats": {
+        "totalClients": "Total Clientes",
+        "mrr": "MRR",
+        "postsToday": "Posts Hoy",
+        "activeFunnels": "Embudos Activos"
+      },
+      "tabs": {
+        "overview": "Resumen",
+        "tenants": "Inquilinos",
+        "billing": "Facturación",
+        "settings": "Configuración"
+      }
+    },
+    "client": {
+      "title": "Panel de Cliente",
+      "welcome": "Bienvenido",
+      "stats": {
+        "postsCreated": "Posts Creados",
+        "postsScheduled": "Posts Programados",
+        "postsPublished": "Posts Publicados",
+        "views": "Vistas",
+        "clicks": "Clics",
+        "leads": "Leads",
+        "affiliateRevenue": "Ingresos por Afiliados"
+      },
+      "actions": {
+        "launchProductResearch": "Lanzar Investigación de Productos",
+        "generateContent": "Generar Nuevo Contenido",
+        "createFunnel": "Crear Embudo",
+        "viewLeads": "Ver Leads"
+      },
+      "tabs": {
+        "overview": "Resumen",
+        "products": "Productos",
+        "content": "Contenido",
+        "funnels": "Embudos",
+        "analytics": "Analíticas",
+        "leads": "Leads"
+      }
+    }
+  },
+  "products": {
+    "title": "Productos",
+    "research": {
+      "title": "Investigación de Productos",
+      "launch": "Lanzar Investigación",
+      "scanning": "Escaneando productos en tendencia...",
+      "results": "Resultados de Investigación"
+    },
+    "table": {
+      "name": "Nombre",
+      "source": "Fuente",
+      "score": "Puntuación",
+      "margin": "Margen",
+      "status": "Estado"
+    }
+  },
+  "content": {
+    "title": "Contenido",
+    "generate": {
+      "title": "Generar Contenido",
+      "button": "Generar Contenido de 30 Días",
+      "generating": "Generando contenido..."
+    },
+    "types": {
+      "post": "Post",
+      "script": "Guion",
+      "carousel": "Carrusel",
+      "email": "Correo"
+    }
+  },
+  "funnels": {
+    "title": "Embudos",
+    "create": "Crear Embudo",
+    "name": "Nombre del Embudo",
+    "language": "Idioma",
+    "status": "Estado"
+  },
+  "leads": {
+    "title": "Leads",
+    "name": "Nombre",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "source": "Fuente",
+    "stage": "Etapa",
+    "notes": "Notas"
+  },
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma Preferido",
+    "workspace": "Agencia",
+    "billing": "Facturación"
+  }
+}
+

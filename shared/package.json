@@ -1,0 +1,46 @@
+{
+  "name": "@faner-agency/shared",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "exports": {
+    ".": {
+      "types": "./index.ts",
+      "default": "./index.ts"
+    },
+    "./db": {
+      "types": "./db/index.ts",
+      "default": "./db/index.ts"
+    },
+    "./db/supabase": {
+      "types": "./db/supabase.ts",
+      "default": "./db/supabase.ts"
+    },
+    "./db/types": {
+      "types": "./db/types.ts",
+      "default": "./db/types.ts"
+    },
+    "./ai-tools": {
+      "types": "./ai-tools/index.ts",
+      "default": "./ai-tools/index.ts"
+    },
+    "./memory": {
+      "types": "./memory/index.ts",
+      "default": "./memory/index.ts"
+    },
+    "./auth/types": {
+      "types": "./auth/types.ts",
+      "default": "./auth/types.ts"
+    }
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.71.2",
+    "@supabase/supabase-js": "^2.39.0",
+    "openai": "^4.104.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}

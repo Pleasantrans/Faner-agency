@@ -1,0 +1,146 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "language": "Language"
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "subtitle": "Sign in to your account",
+      "email": "Email",
+      "password": "Password",
+      "button": "Login",
+      "forgotPassword": "Forgot password?",
+      "createAccount": "Create account",
+      "errors": {
+        "invalidCredentials": "Invalid email or password",
+        "required": "Fields are required"
+      }
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Get started with FANER AGENCY",
+      "fullName": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "workspaceName": "Your Agency Name",
+      "button": "Create Account",
+      "alreadyHaveAccount": "Already have an account?",
+      "login": "Sign in"
+    },
+    "forgotPassword": {
+      "title": "Recover Password",
+      "subtitle": "We'll send you a link to recover your password",
+      "email": "Email",
+      "button": "Send Link",
+      "backToLogin": "Back to login"
+    }
+  },
+  "dashboard": {
+    "superadmin": {
+      "title": "Super Admin Dashboard",
+      "stats": {
+        "totalClients": "Total Clients",
+        "mrr": "MRR",
+        "postsToday": "Posts Today",
+        "activeFunnels": "Active Funnels"
+      },
+      "tabs": {
+        "overview": "Overview",
+        "tenants": "Tenants",
+        "billing": "Billing",
+        "settings": "Settings"
+      }
+    },
+    "client": {
+      "title": "Client Dashboard",
+      "welcome": "Welcome",
+      "stats": {
+        "postsCreated": "Posts Created",
+        "postsScheduled": "Posts Scheduled",
+        "postsPublished": "Posts Published",
+        "views": "Views",
+        "clicks": "Clicks",
+        "leads": "Leads",
+        "affiliateRevenue": "Affiliate Revenue"
+      },
+      "actions": {
+        "launchProductResearch": "Launch Product Research",
+        "generateContent": "Generate New Content",
+        "createFunnel": "Create Funnel",
+        "viewLeads": "View Leads"
+      },
+      "tabs": {
+        "overview": "Overview",
+        "products": "Products",
+        "content": "Content",
+        "funnels": "Funnels",
+        "analytics": "Analytics",
+        "leads": "Leads"
+      }
+    }
+  },
+  "products": {
+    "title": "Products",
+    "research": {
+      "title": "Product Research",
+      "launch": "Launch Research",
+      "scanning": "Scanning for trending products...",
+      "results": "Research Results"
+    },
+    "table": {
+      "name": "Name",
+      "source": "Source",
+      "score": "Score",
+      "margin": "Margin",
+      "status": "Status"
+    }
+  },
+  "content": {
+    "title": "Content",
+    "generate": {
+      "title": "Generate Content",
+      "button": "Generate 30 Days Content",
+      "generating": "Generating content..."
+    },
+    "types": {
+      "post": "Post",
+      "script": "Script",
+      "carousel": "Carousel",
+      "email": "Email"
+    }
+  },
+  "funnels": {
+    "title": "Funnels",
+    "create": "Create Funnel",
+    "name": "Funnel Name",
+    "language": "Language",
+    "status": "Status"
+  },
+  "leads": {
+    "title": "Leads",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "source": "Source",
+    "stage": "Stage",
+    "notes": "Notes"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Preferred Language",
+    "workspace": "Agency",
+    "billing": "Billing"
+  }
+}
+

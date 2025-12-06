@@ -1,0 +1,22 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "crons": [
+    {
+      "path": "/api/cron/publish-content",
+      "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/cron/product-scan",
+      "schedule": "0 2 * * *"
+    },
+    {
+      "path": "/api/cron/content-creation",
+      "schedule": "0 9 * * 1"
+    }
+  ]
+}
+

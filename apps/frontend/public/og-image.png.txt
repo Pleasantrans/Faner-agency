@@ -1,0 +1,73 @@
+# OG Image Generation Instructions
+
+Since we can't generate actual PNG images programmatically here, follow these steps to create your OG image:
+
+## Option 1: Use Canva (Recommended)
+1. Go to canva.com
+2. Create custom size: 1200 x 630 px
+3. Use this design:
+
+**Background**: 
+- Gradient from #8b5cf6 (top left) to #06b6d4 (bottom right)
+
+**Content**:
+- Logo (F with arrows) - top left, white
+- Headline: "FANER AGENCY" - Large, bold, white, centered
+- Subheadline: "AI Marketing Platform" - Medium, white 80%, centered
+- Features: 3 icons with text:
+  - "✨ AI Content Generation"
+  - "🔍 Product Research"
+  - "📊 Lead Management"
+- Badges: "🇭🇹 🇺🇸 🇪🇸 Multilingual"
+- Footer: "faner.agency" - small, white 60%
+
+## Option 2: Use Figma
+1. Create 1200x630 artboard
+2. Apply gradient background (#8b5cf6 → #06b6d4)
+3. Add text elements with Inter font
+4. Export as PNG
+
+## Option 3: Use Online OG Image Generator
+- og-image-generator.vercel.app
+- upload.io/og-image
+- ogimage.xyz
+
+## Save As:
+`apps/frontend/public/og-image.png`
+
+## Usage:
+Already configured in `app/layout.tsx`:
+```typescript
+images: [
+  {
+    url: '/og-image.png',
+    width: 1200,
+    height: 630,
+  },
+],
+```
+
+## Alternative: Dynamic OG Images
+For dynamic OG images per page, use Vercel OG:
+```bash
+npm install @vercel/og
+```
+
+Create `app/api/og/route.tsx`:
+```typescript
+import { ImageResponse } from '@vercel/og';
+
+export async function GET() {
+  return new ImageResponse(
+    (
+      <div style={{ background: 'linear-gradient(135deg, #8b5cf6, #06b6d4)', width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <h1 style={{ fontSize: 80, color: 'white' }}>FANER AGENCY</h1>
+      </div>
+    ),
+    { width: 1200, height: 630 }
+  );
+}
+```
+
+This creates dynamic OG images on-the-fly!
+

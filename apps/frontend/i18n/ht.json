@@ -1,0 +1,146 @@
+{
+  "common": {
+    "loading": "Chaje...",
+    "error": "Erè",
+    "success": "Siksè",
+    "save": "Sove",
+    "cancel": "Anile",
+    "delete": "Efase",
+    "edit": "Modifye",
+    "create": "Kreye",
+    "search": "Chèche",
+    "filter": "Filtre",
+    "language": "Lang"
+  },
+  "auth": {
+    "login": {
+      "title": "Konekte",
+      "subtitle": "Antre nan kont ou",
+      "email": "Imèl",
+      "password": "Modpas",
+      "button": "Antre",
+      "forgotPassword": "Ou bliye modpas ou?",
+      "createAccount": "Kreye kont",
+      "errors": {
+        "invalidCredentials": "Imèl oswa modpas pa kòrèk",
+        "required": "Chan yo obligatwa"
+      }
+    },
+    "register": {
+      "title": "Kreye kont",
+      "subtitle": "Kòmanse ak FANER AGENCY",
+      "fullName": "Non konplè",
+      "email": "Imèl",
+      "password": "Modpas",
+      "confirmPassword": "Konfime modpas",
+      "workspaceName": "Non ajans ou",
+      "button": "Kreye kont",
+      "alreadyHaveAccount": "Ou gen kont deja?",
+      "login": "Konekte"
+    },
+    "forgotPassword": {
+      "title": "Rekupere modpas",
+      "subtitle": "Nou pral voye yon lyen pou rekipere modpas ou",
+      "email": "Imèl",
+      "button": "Voye lyen",
+      "backToLogin": "Retounen nan koneksyon"
+    }
+  },
+  "dashboard": {
+    "superadmin": {
+      "title": "Dashboard Super Admin",
+      "stats": {
+        "totalClients": "Total Kliyan",
+        "mrr": "MRR",
+        "postsToday": "Posts Jodi a",
+        "activeFunnels": "Funnels Aktif"
+      },
+      "tabs": {
+        "overview": "Apèsi",
+        "tenants": "Kliyan",
+        "billing": "Faktirasyon",
+        "settings": "Anviwònman"
+      }
+    },
+    "client": {
+      "title": "Dashboard Kliyan",
+      "welcome": "Byenveni",
+      "stats": {
+        "postsCreated": "Posts Kreye",
+        "postsScheduled": "Posts Pwograme",
+        "postsPublished": "Posts Pibliye",
+        "views": "Vizit",
+        "clicks": "Klik",
+        "leads": "Leads",
+        "affiliateRevenue": "Reveni Afilyasyon"
+      },
+      "actions": {
+        "launchProductResearch": "Lanse rechèch pwodui",
+        "generateContent": "Jenere nouvo kontni",
+        "createFunnel": "Kreye funnel",
+        "viewLeads": "Gade leads"
+      },
+      "tabs": {
+        "overview": "Apèsi",
+        "products": "Pwodui",
+        "content": "Kontni",
+        "funnels": "Funnels",
+        "analytics": "Analitik",
+        "leads": "Leads"
+      }
+    }
+  },
+  "products": {
+    "title": "Pwodui",
+    "research": {
+      "title": "Rechèch Pwodui",
+      "launch": "Lanse rechèch",
+      "scanning": "N ap chèche pwodui ki vann...",
+      "results": "Rezilta rechèch"
+    },
+    "table": {
+      "name": "Non",
+      "source": "Sous",
+      "score": "Nòt",
+      "margin": "Marge",
+      "status": "Estati"
+    }
+  },
+  "content": {
+    "title": "Kontni",
+    "generate": {
+      "title": "Jenere Kontni",
+      "button": "Jenere 30 jou kontni",
+      "generating": "N ap jenere kontni..."
+    },
+    "types": {
+      "post": "Post",
+      "script": "Script",
+      "carousel": "Karousèl",
+      "email": "Imèl"
+    }
+  },
+  "funnels": {
+    "title": "Funnels",
+    "create": "Kreye Funnel",
+    "name": "Non funnel",
+    "language": "Lang",
+    "status": "Estati"
+  },
+  "leads": {
+    "title": "Leads",
+    "name": "Non",
+    "email": "Imèl",
+    "phone": "Telefòn",
+    "source": "Sous",
+    "stage": "Etap",
+    "notes": "Nòt"
+  },
+  "settings": {
+    "title": "Anviwònman",
+    "language": "Lang preferans",
+    "workspace": "Ajans",
+    "billing": "Faktirasyon"
+  }
+}
+
