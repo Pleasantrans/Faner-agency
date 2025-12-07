@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { createClient } from '@/lib/supabase-browser';
+import { createBrowserClient } from '@supabase/ssr';
 import { LineChart, Line, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Area, AreaChart } from 'recharts';
 import { TrendingUp, Users, FileText, Target, Activity, ArrowUpRight } from 'lucide-react';
 
@@ -21,7 +21,10 @@ export default function SuperAdminDashboardPage() {
   });
   const [creating, setCreating] = useState(false);
 
-  const supabase = createClient();
+  const supabase = createBrowserClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  );
 
   // Chart data - Growth over time
   const growthData = [

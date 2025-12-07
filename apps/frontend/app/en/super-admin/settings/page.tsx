@@ -1,8 +1,8 @@
 'use client';
 
 import { useI18n } from '../../../providers';
-import { Sidebar } from '@/components/layout/Sidebar';
-import { Topbar } from '@/components/layout/Topbar';
+import { Sidebar } from '../../../../components/layout/Sidebar';
+import { Topbar } from '../../../../components/layout/Topbar';
 import { Save } from 'lucide-react';
 import { useState } from 'react';
 

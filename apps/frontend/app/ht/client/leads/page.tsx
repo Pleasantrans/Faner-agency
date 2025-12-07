@@ -1,8 +1,8 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { createClient } from '@/lib/supabase-browser';
-import { exportToCSV } from '@/lib/export/csv';
+import { createBrowserClient } from '@supabase/ssr';
+import { exportToCSV } from '../../../../lib/export/csv';
 import { 
   Users, 
   Search,
@@ -41,7 +41,10 @@ const statusConfig = {
 };
 
 export default function LeadsPage() {
-  const supabase = createClient();
+  const supabase = createBrowserClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  );
   const [loading, setLoading] = useState(true);
   const [leads, setLeads] = useState<Lead[]>([]);
   const [filteredLeads, setFilteredLeads] = useState<Lead[]>([]);

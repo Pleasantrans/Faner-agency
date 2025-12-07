@@ -3,8 +3,8 @@
 import { useEffect, useState } from 'react';
 import { supabase } from '@shared/db/supabase';
 import { useI18n } from '../../../providers';
-import { Sidebar } from '@/components/layout/Sidebar';
-import { Topbar } from '@/components/layout/Topbar';
+import { Sidebar } from '../../../../components/layout/Sidebar';
+import { Topbar } from '../../../../components/layout/Topbar';
 import { TrendingUp, Eye, MousePointerClick } from 'lucide-react';
 import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip } from 'recharts';
 

@@ -1,9 +1,9 @@
 'use client';
 
 import { useState } from 'react';
-import { useTranslation } from '@/hooks/useTranslation';
+import { useTranslation } from '../../hooks/useTranslation';
 import { Globe, Check } from 'lucide-react';
-import { type Language } from '@/i18n/translations';
+import { type Language } from '../../i18n/translations';
 
 export function LanguageSwitcher() {
   const { language, changeLanguage, getLanguageName } = useTranslation();

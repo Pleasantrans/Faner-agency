@@ -1,8 +1,8 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { createClient } from '@/lib/supabase-browser';
-import { ThemeToggle } from '@/components/theme/ThemeToggle';
+import { createBrowserClient } from '@supabase/ssr';
+import { ThemeToggle } from '../../../../components/theme/ThemeToggle';
 import { 
   Bell, 
   Key, 
@@ -15,7 +15,10 @@ import {
 } from 'lucide-react';
 
 export default function SettingsPage() {
-  const supabase = createClient();
+  const supabase = createBrowserClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  );
   const [saving, setSaving] = useState(false);
   const [settings, setSettings] = useState({
     notifications: {

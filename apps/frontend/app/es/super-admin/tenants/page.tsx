@@ -3,8 +3,8 @@
 import { useEffect, useState } from 'react';
 import { supabase } from '@shared/db/supabase';
 import { useI18n } from '../../../providers';
-import { Sidebar } from '@/components/layout/Sidebar';
-import { Topbar } from '@/components/layout/Topbar';
+import { Sidebar } from '../../../../components/layout/Sidebar';
+import { Topbar } from '../../../../components/layout/Topbar';
 import { Users, Search, Plus, MoreVertical } from 'lucide-react';
 
 export default function TenantsPage() {

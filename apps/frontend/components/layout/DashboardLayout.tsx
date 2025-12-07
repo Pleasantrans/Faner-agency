@@ -2,10 +2,10 @@
 
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
-import { createClient } from '@/lib/supabase-browser';
+import { createBrowserClient } from '@supabase/ssr';
 import { useState } from 'react';
-import { useTranslation } from '@/hooks/useTranslation';
-import { LanguageSwitcher } from '@/components/language/LanguageSwitcher';
+import { useTranslation } from '../../hooks/useTranslation';
+import { LanguageSwitcher } from '../language/LanguageSwitcher';
 
 interface DashboardLayoutProps {
   children: React.ReactNode;
@@ -15,7 +15,10 @@ interface DashboardLayoutProps {
 export default function DashboardLayout({ children, userRole }: DashboardLayoutProps) {
   const router = useRouter();
   const pathname = usePathname();
-  const supabase = createClient();
+  const supabase = createBrowserClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  );
   const [loggingOut, setLoggingOut] = useState(false);
   const { t, language } = useTranslation();
 

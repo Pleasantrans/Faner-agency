@@ -20,7 +20,12 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"],
+      "@/*": ["./"],
+      "@/lib/*": ["./lib/*"],
+      "@/components/*": ["./components/*"],
+      "@/hooks/*": ["./hooks/*"],
+      "@/contexts/*": ["./contexts/*"],
+      "@/app/*": ["./app/*"],
       "@shared/*": ["../../shared/*"]
     }
   },

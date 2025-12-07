@@ -2,13 +2,16 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { createClient } from '@/lib/supabase-browser';
-import { useTranslation } from '@/hooks/useTranslation';
+import { createBrowserClient } from '@supabase/ssr';
+import { useTranslation } from '../../../../hooks/useTranslation';
 import Link from 'next/link';
 import { Eye, EyeOff } from 'lucide-react';
 
 export default function LoginPage() {
-  const supabase = createClient();
+  const supabase = createBrowserClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  );
   const router = useRouter();
   const { t, language } = useTranslation();
   const [email, setEmail] = useState('');

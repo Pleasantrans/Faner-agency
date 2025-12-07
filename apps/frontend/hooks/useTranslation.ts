@@ -1,7 +1,7 @@
 'use client';
 
 import { usePathname, useRouter } from 'next/navigation';
-import { translations, type Language } from '@/i18n/translations';
+import { translations, type Language } from '../i18n/translations';
 
 /**
  * Translation hook for easy access to translations

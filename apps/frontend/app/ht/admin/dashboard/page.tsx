@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { createClient } from '@/lib/supabase-browser';
+import { createBrowserClient } from '@supabase/ssr';
 import { LineChart, Line, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area } from 'recharts';
 import { TrendingUp, Users, BarChart3, Activity, DollarSign, Target } from 'lucide-react';
 
@@ -22,7 +22,10 @@ export default function AdminDashboardPage() {
     monthlyGenerated: 0,
   });
   const [customers, setCustomers] = useState<AssignedWorkspace[]>([]);
-  const supabase = createClient();
+  const supabase = createBrowserClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  );
 
   // Performance data for charts
   const performanceData = [

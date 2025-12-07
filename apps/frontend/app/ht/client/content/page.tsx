@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { createClient } from '@/lib/supabase-browser';
+import { createBrowserClient } from '@supabase/ssr';
 import { 
   Sparkles, 
   Calendar, 
@@ -41,7 +41,10 @@ const templates: ContentTemplate[] = [
 ];
 
 export default function ContentGenerationPage() {
-  const supabase = createClient();
+  const supabase = createBrowserClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  );
   const [loading, setLoading] = useState(false);
   const [workspaceId, setWorkspaceId] = useState<string | null>(null);
   const [activeTab, setActiveTab] = useState<'quick' | 'planner' | 'history'>('quick');
